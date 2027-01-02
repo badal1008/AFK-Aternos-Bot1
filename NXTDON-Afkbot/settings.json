@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "BOT01",
+    "username": "Sarvesvehh",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "diksha1234567890.aternos.me:45384",
+    "port": 45384,
     "version": "",
     "try-creative": false
   },
